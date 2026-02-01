@@ -1,0 +1,20 @@
+# Dependencias (Nunca se suben, pesan demasiado)
+node_modules/
+
+# Reportes de Cobertura (Se generan localmente cada vez que corres el test)
+coverage/
+
+# Logs de error de NPM
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Archivos de configuración de entorno (Si llegaras a usarlos)
+.env
+
+# Archivos del sistema (Evita basura de Windows/Mac)
+Thumbs.db
+.DS_Store
+
+# Base de datos local (Como tu archivo de SQLite si no quieres compartir los datos reales)
+*.sqlite
